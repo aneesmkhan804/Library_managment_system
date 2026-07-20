@@ -1,0 +1,47 @@
+[
+    {
+        "book_id": 1,
+        "title": "Python Programming",
+        "author": "Anees",
+        "status": "Available"
+    },
+    {
+        "id": "b12bb58d",
+        "title": "novel",
+        "author": "anees",
+        "isbn": "1231",
+        "total_copies": 10,
+        "available_copies": 10
+    },
+    {
+        "id": "c60e5763",
+        "title": "novel",
+        "author": "anees",
+        "isbn": "1234",
+        "total_copies": 30,
+        "available_copies": 30
+    },
+    {
+        "id": "e31307ca",
+        "title": "book",
+        "author": "bilal",
+        "isbn": "3245",
+        "total_copies": 20,
+        "available_copies": 20
+    },
+    {
+        "id": "b808c6ba",
+        "title": "book",
+        "author": "bilal",
+        "isbn": "12345",
+        "total_copies": 110,
+        "available_copies": 110
+    },
+    {
+        "id": "520140",
+        "title": "aneed",
+        "author": "bilal",
+        "total": 12,
+        "available": 11
+    }
+]

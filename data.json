@@ -1,0 +1,42 @@
+{
+    "books": [
+        {
+            "book_id": 1,
+            "title": "Python Programming",
+            "author": "John Smith",
+            "available": true
+        },
+        {
+            "book_id": 2,
+            "title": "Artificial Intelligence",
+            "author": "Stuart Russell",
+            "available": true
+        },
+        {
+            "book_id": 3,
+            "title": "Data Structures",
+            "author": "Mark Allen",
+            "available": false
+        }
+    ],
+    "members": [
+        {
+            "member_id": 1,
+            "name": "Anees Ahmed"
+        },
+        {
+            "member_id": 2,
+            "name": "Ali Khan"
+        },
+        {
+            "member_id": 3,
+            "name": "Ahmed Raza"
+        }
+    ],
+    "loans": [
+        {
+            "book_id": 3,
+            "member_id": 1
+        }
+    ]
+}

@@ -1,0 +1,27 @@
+[
+    {
+        "username": "admin",
+        "password": "123",
+        "role": "admin"
+    },
+    {
+        "id": "87ba11f6",
+        "name": "anees ahmed",
+        "email": "anees@gmail.com"
+    },
+    {
+        "id": "f8309e52",
+        "name": "anees",
+        "email": "ans@gmail.com"
+    },
+    {
+        "id": "604f1d77",
+        "name": "ali",
+        "email": "ans@gmail.com"
+    },
+    {
+        "id": "233050",
+        "name": "anees",
+        "contact": "0340"
+    }
+]
